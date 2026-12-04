@@ -1,0 +1,9 @@
+Proyecto SIRA - Datos de prueba
+
+- Credenciales de acceso (Login):
+  Correo: admin@sira.com
+  Clave: 123456
+
+- Datos de prueba para consultar:
+  Seriales de armas: AB3456, CA4321
+  Cédulas de usuarios: 1234567890, 9876543210
